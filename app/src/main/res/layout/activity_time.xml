@@ -185,21 +185,23 @@
         app:layout_constraintStart_toStartOf="@id/header"
         app:layout_constraintTop_toBottomOf="@id/header" />
 
-    <TextView
-        android:id="@+id/textView14"
+
+    <Chronometer
+        android:id="@+id/chronometer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="28dp"
-        android:text="00:00:00"
         android:textColor="#FFFFFF"
-        android:textSize="56sp"
+        android:textSize="40sp"
         android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="@id/header"
-        app:layout_constraintStart_toStartOf="@id/header"
-        app:layout_constraintTop_toBottomOf="@id/textView13" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.651" />
 
     <android.widget.Button
-        android:id="@+id/button2"
+        android:id="@+id/btn_start"
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:layout_marginHorizontal="8dp"
@@ -214,7 +216,7 @@
         app:layout_constraintStart_toStartOf="parent" />
 
     <android.widget.Button
-        android:id="@+id/button"
+        android:id="@+id/btn_stop"
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:layout_marginHorizontal="8dp"
@@ -232,6 +234,7 @@
         android:id="@+id/btn_backpj_main"
         android:layout_width="68dp"
         android:layout_height="40dp"
+        android:textColor="#FFFFFF"
         android:layout_marginHorizontal="20dp"
         android:background="@drawable/bg_header"
         android:text="MAIN"
@@ -262,7 +265,6 @@
         android:layout_marginHorizontal="8dp"
         android:background="@drawable/bg_nav"
         android:text="TIME"
-        android:textColor="#FFFFFF"
         android:textSize="20sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
